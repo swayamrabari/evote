@@ -1,0 +1,17 @@
+[Unit]
+Description=eVote Backend API
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/var/www/evote/backend
+ExecStart=/usr/bin/node /var/www/evote/backend/src/server.js
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+Environment=PORT=4000
+
+[Install]
+WantedBy=multi-user.target

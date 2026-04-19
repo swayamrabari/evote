@@ -1,0 +1,17 @@
+# git igonore file for evote full stack project
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+
+# OS generated files
+.DS_Store
+
